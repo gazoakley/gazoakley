@@ -17,7 +17,7 @@ No present is ever expected, but if you'd like to get me something, anything her
 | Homeware | [The White Company gift card](https://www.thewhitecompany.com/uk/giftcards) | Any amount, probably for candles or reed diffusers |
 | Glasses | [Iittala Ultima Thule highball glasses](https://www.iittala.com/en-gb/tableware/drinkware/beer-glasses/ultima-thule-highball-38cl-2pcs-1008517), clear, 38cl | Sold in pairs, good as a joint present |
 | Books | Anything new from Jay Foreman (Map Men), Randall Munroe (xkcd) or Matt Parker. Also Tom Scott, CGP Grey or the Jet Lag: The Game crew, if they write one | New releases only, as I may have the older ones. Please check with me or include a gift receipt |
-| Alcohol-free fizz | [M&S Fizzero](https://www.marksandspencer.com/food/fizzero/p/fdp60203527), Noughty Sparkling Chardonnay or Vilarnau 0.0%. Pricier treat: Wild Idol | Fizzero is the one I know. I'd enjoy trying the others |
+| Alcohol-free fizz | [M&S Fizzero](https://www.marksandspencer.com/food/fizzero/p/fdp60203527), Noughty Sparkling Chardonnay or Vilarnau 0.0% | Fizzero is the one I know. I'd enjoy trying the others |
 | Alcohol-free beer | Pop into That Beer Place, 116 Foregate Street, Chester, and ask for ideas. I've really liked Track Sonoma AF and Kasteel Rouge AF | Tell Dale it's for Gaz, Matt's other half. Anyone behind the counter will have good ideas too |
 
 ## Easy to skip
