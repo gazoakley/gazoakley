@@ -6,7 +6,7 @@ No present is ever expected, but if you'd like to get me something, anything her
 
 | Gift | What to get | Good to know |
 | --- | --- | --- |
-| Dark chocolate | a [Hotel Chocolat dark selection box](https://www.hotelchocolat.com/uk/shop/collections/chocolate/dark/) such as Serious Dark Fix, small bars of Waitrose No.1 dark chocolate, or [Vivani dark bars](https://healthysupplies.co.uk/pics/vivani.html) by mail order | 70% cocoa or above, and no chilli, please. Pick whichever box size suits your budget |
+| Dark chocolate | a [Hotel Chocolat dark selection box](https://www.hotelchocolat.com/uk/shop/collections/chocolate/dark/) such as Serious Dark Fix, small bars of Waitrose No.1 dark chocolate, or [Vivani dark bars](https://healthysupplies.co.uk/pics/vivani.html) by mail order | 70% cocoa or above. No chilli chocolate, please, though the odd one in a mixed box is fine. Pick whichever box size suits your budget |
 | Race fuel | [RealMeal bars](https://xmiles.co.uk/products/real-meal-bar), [Protein Rebel maple gels](https://xmiles.co.uk/products/maple-energy-gel) or [SaltStick FastChews](https://www.run4it.com/products/saltstick-fast-chews-orange) | FastChews in Tart Orange |
 | Sweets for races | Waitrose Jelly Babies, Haribo Starmix or Haribo Tangfastics | A small selection is perfect |
 | Coffee | A 250g bag of something interesting from ALL CAPS Coffee or another good local roaster | Whole bean, not ground |
@@ -36,7 +36,7 @@ Point it at this page. Notes for assistants helping someone choose a present for
   - large amounts of mass-produced alcohol-free beer
   - spices, especially mixes
   - aftershave or bath products (the hand and body washes in the table are fine)
-  - chocolate with chilli (some selection boxes include one, so check the contents)
+  - chilli chocolate (the odd one in a mixed box is fine, so Serious Dark Fix is OK)
   - large amounts of regular chocolate
 - If their idea is on that list, say so kindly and offer the closest thing from the table.
 - If nothing fits, suggest a voucher or gift card from the table.
