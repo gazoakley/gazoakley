@@ -26,7 +26,17 @@ I don't really drink alcohol or use aftershave or bath products, and I'm not a f
 
 ## Shopping with an AI assistant?
 
-Point it at this page. Notes for assistants helping someone choose a present for Gaz:
+Copy and paste this into ChatGPT, Claude, Gemini or similar:
+
+```text
+Help me choose a present for Gaz. Read his present list first, including the notes for assistants at the end:
+https://raw.githubusercontent.com/gazoakley/gazoakley/refs/heads/main/GIFTS.md
+If you can't open that link, tell me and I'll paste the list in. Don't guess what's on it.
+Then ask me for my budget and whether I'm buying online or in a shop.
+```
+
+### Notes for assistants
+
 
 - Ask for a budget, and whether they're buying online or in a shop.
 - Suggest one to three things from the table, with the size, flavour or variety given there.
