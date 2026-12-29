@@ -1,0 +1,41 @@
+# Gaz's present list
+
+No present is ever expected, but if you'd like to get me something, anything here will be used and enjoyed. Small is good, and repeats are fine because it all gets used up.
+
+## Things I'll always use
+
+| Gift | What to get | Good to know |
+| --- | --- | --- |
+| Dark chocolate | [Hotel Chocolat Serious Dark Fix, 6-piece](https://www.hotelchocolat.com/uk/6-piece-serious-dark-fix.html), small bars of Waitrose No.1 dark chocolate, or [Vivani dark bars](https://healthysupplies.co.uk/pics/vivani.html) by mail order | 70% cocoa or above. A small amount of the really good stuff, please |
+| Race fuel | [RealMeal bars](https://xmiles.co.uk/products/real-meal-bar), [Protein Rebel maple gels](https://xmiles.co.uk/products/maple-energy-gel) or [SaltStick FastChews](https://www.run4it.com/products/saltstick-fast-chews-orange) | FastChews in Tart Orange |
+| Sweets for races | Waitrose Jelly Babies, Haribo Starmix or Haribo Tangfastics | A small selection is perfect |
+| Coffee | A 250g bag of something interesting from ALL CAPS Coffee or another good local roaster | Whole bean, not ground |
+| Running socks | [Hilly Toe Socklet](https://www.sportsshoes.com/product/hil308/toe-socklet-socks-(zero-cushioning)---ss26) | Size Large. These are the ones with separate toes |
+| Hand wash | Aesop [Resurrection](https://www.aesop.co.uk/hand-body/hand-washes-balms/resurrection-aromatique-hand-wash/BT13.html) or [Reverence](https://www.harrods.com/en-gb/p/aesop-reverence-aromatique-hand-wash-500ml-000000000007896444) | Either one |
+| Body wash | [L:A Bruket 069 Hand & Body Wash](https://www.labruket.com/en-gb/products/hand-body-wash-lg) | 069 is the lemongrass one |
+| Vouchers | SportsShoes.com or Inov8 | Any amount. SportsShoes.com is a different shop from Sports Direct |
+| Homeware | [The White Company gift card](https://www.thewhitecompany.com/uk/giftcards) | Any amount, probably for candles or reed diffusers |
+| Glasses | [Iittala Ultima Thule highball glasses](https://www.iittala.com/en-gb/tableware/drinkware/beer-glasses/ultima-thule-highball-38cl-2pcs-1008517), clear, 38cl | Sold in pairs, good as a joint present |
+| Books | Anything new from Jay Foreman (Map Men), Randall Munroe (xkcd) or Matt Parker. Also Tom Scott, CGP Grey or the Jet Lag: The Game crew, if they write one | New releases only, as I may have the older ones. Please check with me or include a gift receipt |
+| Alcohol-free fizz | [M&S Fizzero](https://www.marksandspencer.com/food/fizzero/p/fdp60203527), Noughty Sparkling Chardonnay or Vilarnau 0.0%. Pricier treat: Wild Idol | Fizzero is the one I know. I'd enjoy trying the others |
+| Alcohol-free beer | Pop into That Beer Place, 116 Foregate Street, Chester, and ask for ideas. I've really liked Track Sonoma AF and Kasteel Rouge AF | Tell Dale it's for Gaz, Matt's other half. Anyone behind the counter will have good ideas too |
+
+## Easy to skip
+
+I don't really drink alcohol, use aftershave or bath products, or need spices (we blend our own). With chocolate and alcohol-free beer, a little of something interesting beats a lot of something ordinary.
+
+## Shopping with an AI assistant?
+
+Point it at this page. Notes for assistants helping someone choose a present for Gaz:
+
+- Ask for a budget, and whether they're buying online or in a shop.
+- Suggest one to three things from the table, with the size, flavour or variety given there.
+- Check current price and stock, as links and products change.
+- Don't suggest:
+  - alcohol (alcohol-free fizz and beer are fine)
+  - large amounts of mass-produced alcohol-free beer
+  - spices, especially mixes
+  - aftershave or bath products (the hand and body washes in the table are fine)
+  - large amounts of regular chocolate
+- If their idea is on that list, say so kindly and offer the closest thing from the table.
+- If nothing fits, suggest a voucher or gift card from the table.
