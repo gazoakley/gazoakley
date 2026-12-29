@@ -7,7 +7,7 @@ No present is ever expected, but if you'd like to get me something, anything her
 | Gift | What to get | Good to know |
 | --- | --- | --- |
 | Dark chocolate | A [Hotel Chocolat dark selection box](https://www.hotelchocolat.com/uk/shop/collections/chocolate/dark/) such as Serious Dark Fix, small bars of Waitrose No.1 dark chocolate, or [Vivani dark bars](https://healthysupplies.co.uk/pics/vivani.html) by mail order | 70% cocoa or above. No chilli chocolate, please, though the odd one in a mixed box is fine. Pick whichever box size suits your budget |
-| Race fuel | [RealMeal bars](https://xmiles.co.uk/products/real-meal-bar), [Protein Rebel maple gels](https://xmiles.co.uk/products/maple-energy-gel) or [SaltStick FastChews](https://www.run4it.com/products/saltstick-fast-chews-orange) | FastChews in Tart Orange |
+| Race fuel | [RealMeal Tactical bars](https://realmeal.co.uk/products/tactical-adventure-pack-8-bars), [Protein Rebel maple gels](https://xmiles.co.uk/products/maple-energy-gel) or [SaltStick FastChews](https://www.run4it.com/products/saltstick-fast-chews-orange) | RealMeal in the small 75g Tactical size, not the 150g Original. FastChews in Tart Orange |
 | Sweets for races | Waitrose Jelly Babies, Haribo Starmix or Haribo Tangfastics | A small selection is perfect |
 | Coffee | A 250g bag of something interesting from ALL CAPS Coffee or another good local roaster | Whole bean, not ground |
 | Running socks | [Hilly Toe Socklet](https://www.sportsshoes.com/product/hil308/toe-socklet-socks-(zero-cushioning)---ss26) | Size Large. These are the ones with separate toes |
