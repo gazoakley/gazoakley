@@ -6,12 +6,12 @@ No present is ever expected, but if you'd like to get me something, anything her
 
 | Gift | What to get | Good to know |
 | --- | --- | --- |
-| Dark chocolate | A [Hotel Chocolat dark selection box](https://www.hotelchocolat.com/uk/shop/collections/chocolate/dark/) such as Serious Dark Fix, small bars of Waitrose No.1 dark chocolate, or [Vivani dark bars](https://healthysupplies.co.uk/pics/vivani.html) by mail order | 70% cocoa or above. No chilli chocolate, please, though the odd one in a mixed box is fine. Pick whichever box size suits your budget |
-| Race fuel | [RealMeal Tactical bars](https://realmeal.co.uk/products/tactical-adventure-pack-8-bars), [Protein Rebel maple gels](https://xmiles.co.uk/products/maple-energy-gel) or [SaltStick FastChews](https://www.run4it.com/products/saltstick-fast-chews-orange) | RealMeal in the small 75g Tactical size, not the 150g Original. FastChews in Tart Orange |
+| Dark chocolate | A [Hotel Chocolat dark selection box](https://www.hotelchocolat.com/uk/shop/collections/chocolate/dark/) such as Serious Dark Fix, small bars of Waitrose No.1 dark chocolate, or [Vivani dark bars](https://vivani.co.uk/) by mail order | 70% cocoa or above. No chilli chocolate, please, though the odd one in a mixed box is fine. Pick whichever box size suits your budget |
+| Race fuel | [RealMeal Tactical bars](https://realmeal.co.uk/products/tactical-adventure-pack-8-bars), [Protein Rebel Maple Ignite gels](https://proteinrebel.com/products/maple-ignite) or [SaltStick FastChews](https://www.amazon.co.uk/dp/B0CKBT8PPY) | RealMeal: any flavour, and I prefer the small 75g Tactical size, but the bigger bars are fine too. Maple Ignite: the 9-pack is ideal. FastChews: Tart Orange |
 | Sweets for races | Waitrose Jelly Babies, Haribo Starmix or Haribo Tangfastics | A small selection is perfect |
 | Coffee | A 250g bag of something interesting from ALL CAPS Coffee or another good local roaster | Whole bean, not ground |
 | Running socks | [Hilly Toe Socklet](https://www.sportsshoes.com/product/hil308/toe-socklet-socks-(zero-cushioning)---ss26) | Size Large. These are the ones with separate toes |
-| Hand wash | Aesop [Resurrection](https://www.aesop.co.uk/hand-body/hand-washes-balms/resurrection-aromatique-hand-wash/BT13.html) or [Reverence](https://www.harrods.com/en-gb/p/aesop-reverence-aromatique-hand-wash-500ml-000000000007896444) | Either one |
+| Hand wash | Aesop [Resurrection](https://www.aesop.co.uk/hand-body/hand-washes-balms/resurrection-aromatique-hand-wash/BT13.html) or [Reverence](https://www.aesop.co.uk/hand-and-body/hand-washes-and-balms/reverence-aromatique-hand-wash/BT17.html) | Either one |
 | Body wash | [L:A Bruket 069 Hand & Body Wash](https://www.labruket.com/en-gb/products/hand-body-wash-lg) | 069 is the lemongrass one |
 | Vouchers | SportsShoes.com or Inov8 | Any amount. SportsShoes.com is a different shop from Sports Direct |
 | Homeware | [The White Company gift card](https://www.thewhitecompany.com/uk/giftcards) | Any amount, probably for candles or reed diffusers |
